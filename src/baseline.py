@@ -1,14 +1,12 @@
-from __future__ import annotations
-
 from pathlib import Path
 import argparse
+from typing import Union
 
 import pandas as pd
 import yaml
 from sklearn.linear_model import Ridge
 
-
-def read_csv_with_fallback(path: str | Path) -> pd.DataFrame:
+def read_csv_with_fallback(path: Union[str, Path]) -> pd.DataFrame:
     for enc in ("utf-8", "cp932", "shift_jis"):
         try:
             return pd.read_csv(path, encoding=enc)
