@@ -1,7 +1,5 @@
 # Spectral Analysis Competition Starter
 
-こんにちは（菊田）
-
 SIGNATE CLI で提出まで行える最小構成のスターターです。
 大谷来夢
 ## 1. セットアップ
@@ -100,6 +98,8 @@ qstat -u "$USER"
 ├── tests/
 └── experiment_log.md
 ```
+
+初学者向けに、**`src` 内の各ファイルと主要フォルダの役割**を文章で説明したガイドがあります: [docs/beginner_project_guide.md](docs/beginner_project_guide.md)。
 
 ## 実験（exp）管理ルール
 - 設定は `configs/expXXX_*.yaml` に追加
